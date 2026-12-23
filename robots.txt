@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://dailywellnessswap.vercel.app/sitemap.xml
+Sitemap: https://dailywellnessswap-us.vercel.app/sitemap.xml
